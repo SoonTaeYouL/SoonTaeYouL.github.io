@@ -93,6 +93,9 @@ list.reverse()
 list.clear()
 # 길이
 len(list)
+
+list[-1] # 마지막 값
+list[-1:] # 리스트의 마지막 배열을 훌터봄 => 빈 배열에서도 가능
 ```
 
 ## 딕셔너리 Dictionary
@@ -122,6 +125,30 @@ s.remove(4)
 l = [1,1,2,3,4,5,5,6]
 new_l = sorted(list(set(l)))
 ```
+
+## 해시
+
+```python
+from collections import Counter
+
+Counter("mississippi")
+Counter(list("mississippi"))
+# 결과 : Counter({'i': 4, 's': 4, 'p': 2, 'm': 1})
+
+Counter("mississippi")-Counter("miss")
+# 결과 : Counter({'i': 3, 's': 2, 'p': 2})
+
+list = [1,1,2,3,4,4,5,6,5,6,6,7,8,9]
+Counter(list) # Counter({6: 3, 1: 2, 4: 2, 5: 2, 2: 1, 3: 1, 7: 1, 8: 1, 9: 1})
+
+# set()으로 개수 1로 초기화
+# update()로 개수 추가
+
+````
+
+
+
+
 
 
 # <추가 예정 ...>
